@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mintlify — Documentation that works for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Mintlify home"><span class="brand-mark">m</span><span>mintlify</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#features">Product</a><a href="#docs">Resources</a><a href="#customers">Customers</a><a href="#pricing">Pricing</a>
+    </nav>
+    <div class="nav-actions"><a href="#login">Log in</a><a class="button button-small" href="#start">Start building <span>↗</span></a></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="announcement"><span class="announcement-dot"></span>Introducing the Mintlify AI assistant <span class="arrow">→</span></div>
+      <h1>Beautiful docs.<br><span>Built for everyone.</span></h1>
+      <p class="hero-copy">The documentation platform that helps you ship<br>better products, faster.</p>
+      <div class="hero-actions"><a class="button" href="#start">Get started for free <span>→</span></a><a class="button button-quiet" href="#docs">Explore the docs</a></div>
+      <div class="hero-art" aria-label="Abstract illuminated documentation landscape">
+        <div class="horizon"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="ridge ridge-back"></div><div class="ridge ridge-mid"></div><div class="ridge ridge-front"></div>
+        <div class="hero-art-label"><span class="tiny-mark">m</span> A better way to build with docs</div>
+      </div>
+    </section>
+
+    <section class="trusted" id="customers"><p>Trusted by teams building the future</p><div class="logos"><span class="logo-word stripe">stripe</span><span class="logo-word">◉ <b>perplexity</b></span><span class="logo-word linear">linear</span><span class="logo-word">◈ <b>LOOM</b></span><span class="logo-word raycast">raycast</span><span class="logo-word">◉ <b>HELIUS</b></span></div></section>
+
+    <section class="section features" id="features">
+      <div class="section-heading"><span class="eyebrow">A new standard for docs</span><h2>Everything you need to<br>build a great docs site.</h2><p>From first draft to polished product, Mintlify gives your team<br>the tools to create documentation people love to use.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-wide"><div class="feature-copy"><span class="card-label">WRITE & DESIGN</span><h3>Docs that feel like<br>your product.</h3><p>Create a beautiful, on-brand experience that makes every interaction feel intuitive.</p></div><div class="mini-browser"><div class="browser-top"><i></i><i></i><i></i><span>acme.mintlify.app</span></div><div class="browser-body"><div class="mini-sidebar"><b>ACME</b><em></em><em></em><em></em><em></em></div><div class="mini-content"><small>GETTING STARTED</small><strong>Welcome to Acme</strong><span></span><span class="short"></span><div class="mini-callout">✦ &nbsp;Build something brilliant.</div></div></div></div></article>
+        <article class="feature-card"><div class="card-visual ai-visual"><div class="sparkle">✳</div><div class="ai-pill">✦ &nbsp; Ask anything about your docs</div><div class="ai-answer">How do I authenticate?<br><span>Use your API key in the Authorization header...</span></div></div><span class="card-label">AI-POWERED</span><h3>Answers, not<br>just articles.</h3><p>Help users find what they need with intelligent, context-aware answers.</p></article>
+        <article class="feature-card"><div class="card-visual code-visual"><div class="code-tabs"><span>API reference</span><span>⌘ K</span></div><div class="code-line"><b>1</b><span><i>POST</i> /v1/checkout</span></div><div class="code-line"><b>2</b><span>{ <em>"amount"</em>: 2000,</span></div><div class="code-line"><b>3</b><span>&nbsp; <em>"currency"</em>: "usd" }</span></div></div><span class="card-label">API REFERENCE</span><h3>From API to<br>reference, instantly.</h3><p>Generate accurate, interactive API docs directly from your code.</p></article>
+      </div>
+    </section>
+
+    <section class="docs-section" id="docs"><div class="docs-copy"><span class="eyebrow">THE DOCS PLATFORM</span><h2>More than a place<br>to write things down.</h2><p>Give your users a clear path from curious to confident. Mintlify combines powerful authoring tools with a reading experience that makes complex ideas feel simple.</p><a class="text-link" href="#start">Explore the platform <span>→</span></a><div class="stats"><div><strong>40%</strong><span>faster time to first success</span></div><div><strong>2.5×</strong><span>more docs engagement</span></div></div></div>
+      <div class="docs-mockup"><div class="mock-top"><span class="mock-logo"><i>m</i> ACME</span><span>Documentation &nbsp; Guides &nbsp; API reference</span><span>⌕ &nbsp; Search</span></div><div class="mock-layout"><aside><b>GETTING STARTED</b><span class="selected">Introduction</span><span>Quickstart</span><span>Installation</span><br><b>CORE CONCEPTS</b><span>Authentication</span><span>Errors</span><span>Rate limits</span></aside><div class="mock-article"><small>GUIDES / OVERVIEW</small><h3>Build with Acme</h3><p>Everything you need to get started with the Acme API.</p><div class="welcome-box"><span>✦</span><div><b>Welcome to the docs</b><small>Get up and running in just a few minutes.</small></div></div><h4>Quickstart</h4><p>Make your first API request and see what you can build.</p><div class="mock-code"><div><span>curl</span> https://api.acme.com/v1/hello</div><div><em>-H</em> "Authorization: Bearer YOUR_KEY"</div></div><div class="mock-next">Next: Authentication <span>→</span></div></div></div></div>
+    </section>
+
+    <section class="closing" id="start"><span class="eyebrow">START BUILDING TODAY</span><h2>Docs your users<br>will actually love.</h2><p>Join thousands of teams building better experiences<br>with Mintlify.</p><a class="button" href="#top">Get started for free <span>→</span></a></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">m</span><span>mintlify</span></a><div class="footer-links"><a href="#features">Product</a><a href="#docs">Resources</a><a href="#customers">Customers</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a></div><span class="copyright">© 2025 Mintlify, Inc.</span></footer>
+</body>
+</html>
